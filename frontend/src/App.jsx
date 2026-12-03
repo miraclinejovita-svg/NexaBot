@@ -236,7 +236,7 @@ function App() {
         <header className="topbar">
           <div>
             <p className="eyebrow">YOUR AI WORKSPACE</p>
-            <h1>{messages.length ? 'Conversation' : 'A fresh start'}</h1>
+          <h1>{messages.length ? 'Conversation' : 'NexaBot – Free AI Chat Assistant'}</h1>
           </div>
           <div className={`connection-pill connection-${backendStatus}`}>
             <span className={`status-dot status-${backendStatus}`} />
