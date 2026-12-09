@@ -1,3 +1,4 @@
+
 .app-shell {
   display: grid;
   grid-template-columns: 248px minmax(0, 1fr);
@@ -233,6 +234,29 @@
   line-height: 1.7;
 }
 
+/* SEO introduction section */
+.seo-intro {
+  width: 100%;
+  max-width: 680px;
+  margin: 24px auto;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.seo-intro h3 {
+  margin: 18px 0 6px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-strong);
+}
+
+.seo-intro p {
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
 .suggestion-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -391,6 +415,7 @@
     opacity: 0.38;
     transform: translateY(0);
   }
+
   35% {
     opacity: 1;
     transform: translateY(-3px);
